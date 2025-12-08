@@ -69,7 +69,7 @@ end
 
 gem "mini_magick", "~> 5.3"
 
-gem "aws-sdk-s3", "~> 1.205"
+gem "aws-sdk-s3", "~> 1.206"
 
 gem "descriptive_statistics", "~> 2.5"
 
