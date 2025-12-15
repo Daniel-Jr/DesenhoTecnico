@@ -73,6 +73,6 @@ gem "aws-sdk-s3", "~> 1.205"
 
 gem "descriptive_statistics", "~> 2.5"
 
-gem "openssl", "~> 3.3.1"
+gem "openssl", "~> 4.0.0"
 
 gem "chartkick", "~> 5.2"
